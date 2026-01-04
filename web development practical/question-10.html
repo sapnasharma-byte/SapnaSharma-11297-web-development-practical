@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>My Website Layout</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color: #dcdcdc;
+        }
+
+        .header{
+            background-color: #0b3d0b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav{
+            background-color: #2b2b2b;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .nav a{
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .main{
+            display: flex;
+            justify-content: space-between;
+            padding: 30px;
+        }
+
+        .left{
+            background-color: #eaeaea;
+            width: 48%;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .right{
+            background-color: #eaeaea;
+            width: 48%;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .footer{
+            background-color: #4a8f3a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px){
+            .main{
+                flex-direction: column;
+            }
+
+            .left, .right{
+                width: 100%;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        My Website Layout
+    </div>
+
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="main">
+        <div class="left">
+            <h3>Left Section</h3>
+            <p>This is the left content area.</p>
+        </div>
+
+        <div class="right">
+            <h3>Right Section</h3>
+            <p>This is the right content area.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2025 My Website
+    </div>
+
+</body>
+</html>

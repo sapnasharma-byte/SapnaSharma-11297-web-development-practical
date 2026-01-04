@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>DOM Manipulation Demo</title>
+</head>
+<body>
+
+    <h1 id="main-title">Original Title</h1>
+    
+    <p class="description">This is a simple paragraph.</p>
+    
+    <div id="container">
+        </div>
+
+    <button onclick="changeContent()">Update Page</button>
+
+    <script>
+        function changeContent() {
+            
+            const title = document.getElementById('main-title');
+            title.innerText = "Title Updated via JS!";
+            title.style.color = "red";
+
+            const desc = document.querySelector('.description');
+            desc.style.fontWeight = "bold";
+            desc.style.backgroundColor = "blue";
+
+           
+            const container = document.getElementById('container');
+            container.innerHTML = `
+                <ul style="border: 1px solid black; padding: 10px;">
+                    <li>Item One (Added via innerHTML)</li>
+                    <li>Item Two (Added via innerHTML)</li>
+                </ul>
+            `;
+        }
+    </script>
+
+</body>
+</html>

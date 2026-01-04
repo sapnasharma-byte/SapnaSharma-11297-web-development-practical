@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>Toggle Visibility and Classes</title>
+    <style>
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: #3b5e76;
+            color: white;
+            padding: 20px;
+            margin-top: 10px;
+            transition: all 0.3s;
+        }
+
+        .highlight {
+            background-color: #f1c40f;
+            border: 5px solid #d35400;
+            color: black;
+            transform: scale(1.1);
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>DOM Interaction</h1>
+
+    <button onclick="toggleVisibility()">Show/Hide Box</button>
+    <button onclick="toggleStyle()">Toggle Highlight Class</button>
+
+    <div id="myBox" class="box">
+        Interactive Box
+    </div>
+
+    <script>
+        
+        function toggleVisibility() {
+            const box = document.getElementById('myBox');
+            
+            if (box.style.display === "none") {
+                box.style.display = "block";
+            } else {
+                box.style.display = "none";
+            }
+        }
+
+      
+        function toggleStyle() {
+            const box = document.getElementById('myBox');
+            
+            
+            box.classList.toggle('highlight');
+        }
+    </script>
+
+</body>
+</html>

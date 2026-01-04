@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>JS Functions and Scope</title>
+</head>
+<body>
+
+    <h1>Functions and Scope</h1>
+
+    <h3>Function Invocation</h3>
+    <p id="area-output"></p>
+
+    <h3>Scope Demonstration</h3>
+    <p id="scope-output"></p>
+
+    <script>
+        function calculateArea(width, height) {
+            return width * height; 
+        }
+        const result = calculateArea(12, 8);
+        document.getElementById('area-output').innerText = "Result of calculateArea(12, 5): " + result;
+
+
+        const output = document.getElementById('scope-output');
+
+        function testScope() {
+            if (true) {
+                var varVariable = "I am a var variable";
+                let letVariable = "I am a let variable";
+                const constVariable = "I am a const variable";
+                
+                output.innerHTML += "Inside block (let): " + letVariable + "<br>";
+            }
+
+            output.innerHTML += "Outside block (var): " + varVariable+"<br>";
+
+            try {
+                console.log(letVariable);
+            } catch (err) {
+                output.innerHTML += "Outside block (let): Error - Variable not defined.<br>";
+            }
+        }
+        testScope();
+        const pi = 3.14159;
+        try {
+            pi = 3.14; 
+        } catch (err) {
+            output.innerHTML += "Const Check: Cannot re-assign a constant.";
+        }
+    </script>
+
+</body>
+</html>
